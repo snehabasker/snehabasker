@@ -28,11 +28,11 @@ Every project below has an evaluation, a baseline it has to beat, results report
 - [workmesh](https://github.com/snehabasker/workmesh): HR/Finance agents that talk over the A2A protocol. OAuth token exchange (RFC 8693) at every hop, PII/GDPR handling, SOAP/RaaS/REST connectors. Tested for conformance with the official `a2a-sdk`.
 - [supplyforce](https://github.com/snehabasker/supplyforce): SupplyGraph risk scores inside Salesforce through Agentforce, Apex, Flow and Data Cloud. 51 Apex tests (98% coverage), agent tests 27/27.
 
-**Industry solutions: electronics, energy, audio**
-- [adc-spec-agent](https://github.com/snehabasker/adc-spec-agent): design assistant for chip engineers. Turns a product spec into circuit requirements and a sized design, and an engineer approves or rejects it. Passes **11/11** cases when it can use past design decisions, 0/2 without them.
-- [chiplet-si-surrogate](https://github.com/snehabasker/chiplet-si-surrogate): design tool for chip packaging. A fast ML model estimates signal quality instantly, and a physics solver re-checks every design it proposes. **7× more accurate** than a nearest-neighbour baseline (0.29 vs 1.98 dB error).
-- [wind-fault-detection](https://github.com/snehabasker/wind-fault-detection): predictive maintenance for wind farms from SCADA data. Flags **5 of 6** real faults 12–36 days before they happen; the overall benchmark score ties the baseline.
-- [voicepickup](https://github.com/snehabasker/voicepickup): noise suppression for headset calls that runs in real time (20 ms latency, 1.24M parameters). Call quality (PESQ) **2.99** vs 2.35 for the best classical method.
+**Industry AI products: semiconductors, energy, audio**
+- [adc-spec-agent](https://github.com/snehabasker/adc-spec-agent): Claude tool-use agent that turns a client's product spec into a power- and area-optimised chip design. It calls an optimisation engine (NSGA-II / BoTorch), checks candidates against a simulator, and sends the proposal through an engineer-approval workflow with an append-only audit log. It reuses past project decisions: **11/11** cases pass with history, 0/2 without.
+- [chiplet-si-surrogate](https://github.com/snehabasker/chiplet-si-surrogate): Claude agent with six tools in front of a physics solver, so engineers ask in plain language instead of scripting simulations. An ML model screens 22,500 candidate designs and the solver verifies the shortlist. ML error is **0.29 dB** vs 1.98 dB for a nearest-neighbour baseline.
+- [wind-fault-detection](https://github.com/snehabasker/wind-fault-detection): predictive-maintenance pipeline on turbine SCADA data (scikit-learn, one model per turbine, CI). Flags **5 of 6** real faults 12–36 days ahead, enough time to schedule a repair before an unplanned outage. The overall benchmark score ties the baseline.
+- [voicepickup](https://github.com/snehabasker/voicepickup): real-time noise suppression for headset calls (PyTorch, 20 ms latency, 1.24M parameters), with W&B experiment tracking and Slurm training jobs. Call quality (PESQ) is **2.99** vs 2.35 for the best classical method.
 
 **Systems and performance (C++20 / Rust)**
 - [fedgraph](https://github.com/snehabasker/fedgraph): federated graph query engine over an in-memory graph store and DuckDB, with cost-based planning. Up to **135×** faster than the naive plan on 3.5M GLEIF entities.
