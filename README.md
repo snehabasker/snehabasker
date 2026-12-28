@@ -1,5 +1,7 @@
 ## Hi, I'm Sneha :)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sneha_B-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sneha-b-3583601a7)
+
 **AI & data engineer · Forward Deployed Engineer · Consultant.** I work directly with customers to turn messy, real-world problems into production AI systems: LLM agents, RAG, knowledge graphs, ML models and the data platforms under them. I write Python and C++ at a professional level, plus some Rust.
 
 Every project below has an evaluation, a baseline it has to beat, results reported on a held-out split, and a note on what has *not* been verified yet. Where a result is only a tie, the README says so.
